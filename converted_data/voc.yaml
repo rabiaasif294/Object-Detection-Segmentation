@@ -1,4 +1,4 @@
-path: .
+path: /kaggle/working/Week3_Project/converted_data
 train: images/train
 val: images/val
 test: images/test

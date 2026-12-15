@@ -33,3 +33,4 @@ wandb/
 .cache/
 
 converted_data/images/
+detection/runs/
