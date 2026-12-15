@@ -1,0 +1,33 @@
+# Dataset files
+*.jpg
+*.jpeg
+*.png
+*.xml
+*.tar
+*.zip
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Credentials and secrets
+.env
+.env.*
+*token*
+*secret*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Experiment outputs and caches
+runs/
+wandb/
+.cache/
