@@ -1,0 +1,7 @@
+Category,Split,Image_Count
+Main,train,5717
+Main,trainval,11540
+Main,val,5823
+Segmentation,train,1464
+Segmentation,trainval,2913
+Segmentation,val,1449
