@@ -31,3 +31,5 @@ venv/
 runs/
 wandb/
 .cache/
+
+converted_data/images/
