@@ -1,0 +1,4 @@
+Metric,Score
+Pixel Accuracy,0.9011902213096619
+Mean IoU (21 classes),0.6053273677825928
+Foreground Mean IoU,0.5904499888420105
