@@ -194,6 +194,54 @@ The dataset must be downloaded or attached separately because it is not stored i
 - [Segmentation Model](segmentation/models/)
 - [Segmentation Evaluation Results](segmentation/results/)
 
+
+
+---
+
+## Dockerized Computer Vision Application
+
+A Streamlit application combining YOLOv8 object detection and DeepLabV3 semantic segmentation for the PASCAL VOC 2012 dataset.
+
+### Features
+- YOLOv8 object detection
+- DeepLabV3 semantic segmentation
+- Pretrained model weights
+- CPU-based inference
+- Docker containerization
+
+### Run with Docker
+
+**1. Clone the repository**
+```bash
+git clone https://github.com/rabiaasif294/Object-Detection-Segmentation.git
+```
+
+**2. Navigate to the Docker application**
+```bash
+cd Object-Detection-Segmentation/docker_app
+```
+
+**3. Build the image**
+```bash
+docker build -t week3-computer-vision .
+```
+
+**4. Run the container**
+```bash
+docker run -d --name week3-cv-app -p 8501:8501 week3-computer-vision
+```
+
+**5. Open the application**
+
+Visit http://localhost:8501
+
+The Dockerfile automatically downloads the pretrained model weights from GitHub LFS.
+
+See [`docker_app`](docker_app/) for the application source and Docker configuration.
+
+
+
+
 ## Project Status
 
 **Completed milestones:**
